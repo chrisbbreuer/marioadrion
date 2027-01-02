@@ -99,18 +99,18 @@
     "docs:agent-counts:check": "./buddy docs:agent-counts:check"
   },
   "dependencies": {
-    "@stacksjs/actions": "^0.75.628",
-    "@stacksjs/analytics": "^0.75.628",
-    "@stacksjs/cache": "^0.75.628",
-    "@stacksjs/calendar-api": "^0.75.628",
-    "@stacksjs/datetime": "^0.75.628",
-    "@stacksjs/env": "^0.75.628",
-    "@stacksjs/forms": "^0.75.628",
-    "@stacksjs/image": "^0.75.628",
-    "@stacksjs/path": "^0.75.628",
-    "@stacksjs/strings": "^0.75.628",
-    "pickier": "^0.1.65",
-    "stacks": "^0.75.628"
+    "@stacksjs/actions": "^0.76.54",
+    "@stacksjs/analytics": "^0.76.54",
+    "@stacksjs/cache": "^0.76.54",
+    "@stacksjs/calendar-api": "^0.76.54",
+    "@stacksjs/datetime": "^0.76.54",
+    "@stacksjs/env": "^0.76.54",
+    "@stacksjs/forms": "^0.76.54",
+    "@stacksjs/image": "^0.76.54",
+    "@stacksjs/path": "^0.76.54",
+    "@stacksjs/strings": "^0.76.54",
+    "pickier": "^0.4.6",
+    "stacks": "^0.76.54"
   },
   "workspaces": [
     "storage/framework",
@@ -126,7 +126,7 @@
     "commit-msg": "bun x gitlint --edit \"$1\""
   },
   "devDependencies": {
-    "better-dx": "^0.2.25"
+    "better-dx": "^0.2.47"
   },
   "overrides": {
     "@stacksjs/stx": "0.2.1087",
